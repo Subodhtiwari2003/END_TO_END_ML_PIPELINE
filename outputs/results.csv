@@ -1,0 +1,35 @@
+image_name,predicted_label,confidence_score,duplicate_group_id
+15501054283_1769930885365_originalFileName.webp,cow,0.3274,0
+15501646269_1771849287414_c0900904-90d9-4075-b3cf-d66f3836f889______udder.jpeg,cow,0.2961,1
+15503005739_1771850130079_originalFileName.jpeg,cow,0.3783,2
+15503458995_1771852087958_originalFileName.jpeg,cow,0.4208,3
+15506056344_1771304609663_originalFileName.webp,cow,0.3978,4
+15506178363_1771396347247_originalFileName.webp,cow,0.3322,5
+15506362876_1771298905770_originalFileName.webp,cow,0.3227,6
+15507430553_1771852152649_originalFileName.jpeg,cow,0.3814,7
+15507977491_1771851265520_originalFileName.jpeg,cow,0.3288,8
+15508057157_1771850446880_originalFileName.jpeg,cow,0.4119,9
+15508899541_1771706615639_originalFileName.webp,cow,0.3211,10
+15509019228_1771819579987_originalFileName.webp,cow,0.3443,11
+15509131078_1771741765017_originalFileName.webp,cow,0.3464,12
+15509985498_1771851149749_originalFileName.jpeg,cow,0.425,13
+15510312593_1771851581113_originalFileName.jpeg,cow,0.3904,14
+15511800946_1771850598614_originalFileName.jpeg,cow,0.352,15
+15512343148_1771852162468_originalFileName.jpeg,cow,0.3495,16
+15512581266_1770114886448_originalFileName.webp,cow,0.4016,17
+15512685761_1771308671961_17bca41f-fd76-4d08-8f51-e3f2b352d88f______udder.webp,cow,0.3047,18
+1689343207809_IMG20230714133920.jpg,cow,0.3103,19
+1771852256726_image.jpg,cow,0.2797,20
+2026-02-23 at 9.29.47 PM.png,cow,0.3419,8
+7014211591_1771852685634_originalFileName.jpeg,cow,0.3997,21
+Animal Mela Aug 26 2023.jpg,cow,0.383,22
+Animal Mela IMG 2427.jpeg,cow,0.3913,23
+Animal Mela Image 2.jpeg,cow,0.3697,24
+Animal Mela Image.jpeg,cow,0.293,25
+Animal Mela.jpg,cow,0.3634,26
+Original File from .webp,cow,0.3005,27
+Original File from PrimeTrade.webp,cow,0.3655,28
+Original File from.webp,cow,0.3633,29
+Original File from1.webp,cow,0.3648,30
+data-PM.png,cow,0.4042,31
+file3.webp,cow,0.3159,32
